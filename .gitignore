@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+HW2/data/
+HW2/generated_images_*/
